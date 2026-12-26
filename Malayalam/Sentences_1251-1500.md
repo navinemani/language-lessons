@@ -90,7 +90,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 1303 | Where shall we meet? | നമുക്ക് എവിടെ വച്ച് കാണാം? | namukkŭ eviTe vacchŭ kaaNaam? |
 | 1304 | Come home for dinner on Sunday. | ഞായറാഴ്ച അത്താഴത്തിന് വീട്ടിൽ വരൂ. | njaayaraazhcha atthaazhatthinŭ veeTTil varoo. |
 | 1305 | I'd love to come. | വരാൻ എനിക്ക് സന്തോഷമേയുള്ളൂ. | varaan enikkŭ santhOshamEyuLLoo. |
-| 1306 | Sorry, I have another plan. | ക്ഷമിക്കണം, എനിക്ക് വേറെ പരിപാടിയുണ്ട്. | kshamikkaNam, enikkŭ vERe paripaaTiyuNDŭ. |
+| 1306 | Sorry, I have another plan. | ക്ഷമിക്കണം, എനിക്ക് വേറെ പരിപാടിയുണ്ട്. | kshamikkaNam, enikkŭ vEre paripaaTiyuNDŭ. |
 | 1307 | Maybe another day. | വേറൊരു ദിവസമാകാം. | vEroru divasamaakaam. |
 | 1308 | You must come to my wedding. | എന്റെ കല്യാണത്തിന് നിങ്ങൾ തീർച്ചയായും വരണം. | ente kalyaaNatthinŭ ningaL theercchayaayum varaNam. |
 | 1309 | We'd like to invite your whole family. | കുടുംബത്തെ മുഴുവൻ ഞങ്ങൾ ക്ഷണിക്കുന്നു. | kuTumbatthe muzhuvan njangaL kshaNikkunnu. |
@@ -132,7 +132,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 1345 | Everything went as planned. | എല്ലാം വിചാരിച്ചതുപോലെ നടന്നു. | ellaam vichaaricchathupOle naTannu. |
 | 1346 | It was a wonderful evening. | അത് മനോഹരമായൊരു സായാഹ്നമായിരുന്നു. | athŭ manOharamaayoru saayaahnamaayirunnu. |
 | 1347 | Next time, come to our place. | അടുത്ത തവണ ഞങ്ങളുടെ വീട്ടിൽ വരണം. | aTuttha thavaNa njangaLuTe veeTTil varaNam. |
-| 1348 | Who else is coming? | വേറെ ആരൊക്കെ വരുന്നുണ്ട്? | vERe aarokke varunnuNDŭ? |
+| 1348 | Who else is coming? | വേറെ ആരൊക്കെ വരുന്നുണ്ട്? | vEre aarokke varunnuNDŭ? |
 | 1349 | Let me know by Thursday. | വ്യാഴാഴ്ചയ്ക്കകം അറിയിക്കണം. | vyaazhaazhchaykkakam ariyikkaNam. |
 | 1350 | I'm looking forward to it. | ഞാൻ അതിനായി കാത്തിരിക്കുകയാണ്. | njaan athinaayi kaatthirikkukayaaNŭ. |
 

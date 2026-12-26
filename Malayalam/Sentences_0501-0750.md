@@ -205,7 +205,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 658 | Do you have this in blue? | ഇതിന്റെ നീല നിറമുണ്ടോ? | ithinte neela niramuNDO? |
 | 659 | I don't like this colour. | എനിക്ക് ഈ നിറം ഇഷ്ടമായില്ല. | enikkŭ ee niram ishTamaayilla. |
 | 660 | That colour suits you. | ആ നിറം നിങ്ങൾക്ക് നന്നായി ചേരും. | aa niram ningaLkkŭ nannaayi chErum. |
-| 661 | Show me another design. | വേറെ ഡിസൈൻ കാണിക്കൂ. | vERe Disain kaaNikkoo. |
+| 661 | Show me another design. | വേറെ ഡിസൈൻ കാണിക്കൂ. | vEre Disain kaaNikkoo. |
 | 662 | Will the colour run? | ഇതിന്റെ നിറം ഇളകുമോ? | ithinte niram iLakumO? |
 | 663 | I want a Kerala saree. | എനിക്ക് ഒരു കേരള സാരി വേണം. | enikkŭ oru kEraLa saari vENam. |
 | 664 | Is this pure silk? | ഇത് ശുദ്ധമായ പട്ടാണോ? | ithŭ shuddhamaaya paTTaaNO? |

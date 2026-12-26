@@ -51,7 +51,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 769 | Follow me. | എന്റെ പുറകെ വരൂ. | ente purake varoo. |
 | 770 | Stop at the signal. | സിഗ്നലിൽ നിർത്തൂ. | signalil nirtthoo. |
 | 771 | The road is closed ahead. | മുന്നിൽ റോഡ് അടച്ചിരിക്കുകയാണ്. | munnil rODŭ aTacchirikkukayaaNŭ. |
-| 772 | Is there another way? | വേറെ വഴിയുണ്ടോ? | vERe vazhiyuNDO? |
+| 772 | Is there another way? | വേറെ വഴിയുണ്ടോ? | vEre vazhiyuNDO? |
 | 773 | You'll see a big banyan tree. | അവിടെ ഒരു വലിയ ആൽമരം കാണാം. | aviTe oru valiya aalmaram kaaNaam. |
 | 774 | Our lane is just after that. | അത് കഴിഞ്ഞാലുടനെ ഞങ്ങളുടെ ഇടവഴിയാണ്. | athŭ kazhinnjaaluTane njangaLuTe iTavazhiyaaNŭ. |
 | 775 | Go up the stairs. | പടി കയറിപ്പോകൂ. | paTi kayarippOkoo. |
@@ -60,7 +60,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 778 | Where does this road lead? | ഈ റോഡ് എവിടേക്കാണ്? | ee rODŭ eviTEkkaaNŭ? |
 | 779 | Sorry, I'm not from this area. | ക്ഷമിക്കണം, ഞാൻ ഈ നാട്ടുകാരനല്ല/നാട്ടുകാരിയല്ല. | kshamikkaNam, njaan ee naaTTukaaranalla/naaTTukaariyalla. |
 | 780 | Ask at that shop. | ആ കടയിൽ ചോദിച്ചുനോക്കൂ. | aa kaTayil chOdicchunOkkoo. |
-| 781 | The post office has moved. | പോസ്റ്റ് ഓഫീസ് വേറെ സ്ഥലത്തേക്ക് മാറി. | pOsttŭ Ofeesŭ vERe sthalatthEkkŭ maari. |
+| 781 | The post office has moved. | പോസ്റ്റ് ഓഫീസ് വേറെ സ്ഥലത്തേക്ക് മാറി. | pOsttŭ Ofeesŭ vEre sthalatthEkkŭ maari. |
 | 782 | How many kilometres to Thrissur? | തൃശ്ശൂരിലേക്ക് എത്ര കിലോമീറ്ററുണ്ട്? | thrushshoorilEkkŭ ethra kilOmeettaruNDŭ? |
 | 783 | We passed it already. | നമ്മൾ അത് കടന്നുപോയി. | nammaL athŭ kaTannupOyi. |
 | 784 | Send me your location. | ലൊക്കേഷൻ അയച്ചുതരൂ. | lokkEshan ayacchutharoo. |

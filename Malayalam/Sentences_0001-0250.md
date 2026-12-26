@@ -177,7 +177,7 @@ Capital letters carry sound, so names are written in small letters. A slash show
 | 135 | Are you sure? | നിങ്ങൾക്ക് ഉറപ്പാണോ? | ningaLkkŭ urappaaNO? |
 | 136 | What do you think? | നിങ്ങൾക്ക് എന്തു തോന്നുന്നു? | ningaLkkŭ enthu thOnnunnu? |
 | 137 | Why not? | എന്തുകൊണ്ട് പാടില്ല? | enthukoNDŭ paaTilla? |
-| 138 | What else? | വേറെ എന്താണ്? | vERe enthaaNŭ? |
+| 138 | What else? | വേറെ എന്താണ്? | vEre enthaaNŭ? |
 | 139 | Where were you? | നിങ്ങൾ എവിടെയായിരുന്നു? | ningaL eviTeyaayirunnu? |
 | 140 | Did you see my keys? | എന്റെ താക്കോൽ കണ്ടോ? | ente thaakkOl kaNDO? |
 | 141 | Who will come with me? | എന്റെ കൂടെ ആരു വരും? | ente kooTe aaru varum? |

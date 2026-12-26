@@ -219,7 +219,7 @@ Capital letters mark sounds, so sentences do not start with a capital. "You" is 
 | 670 | The tailor will stitch it in two days. | టైలర్ రెండు రోజుల్లో కుడతాడు. | Tailar renDu rOjullO kuDataaDu. |
 | 671 | I came to return this dress. | ఈ డ్రెస్ తిరిగి ఇవ్వడానికి వచ్చాను. | ee Dres tirigi ivvaDaaniki vacchaanu. |
 | 672 | Do you have the receipt? | మీ దగ్గర రసీదు ఉందా? | mee daggara raseedu undaa? |
-| 673 | Is there any discount? | ఏమైనా డిస్కౌంట్ ఉందా? | Emainaa Diskaunt undaa? |
+| 673 | Is there any discount? | ఏమైనా డిస్కౌంట్ ఉందా? | Emainaa DiskaunT undaa? |
 | 674 | Buy one, get one free. | ఒకటి కొంటే ఒకటి ఉచితం. | okaTi konTE okaTi uchitam. |
 | 675 | I'm just looking. | ఊరికే చూస్తున్నాను. | oorikE choostunnaanu. |
 | 676 | We need clothes for the wedding. | మాకు పెళ్ళికి బట్టలు కావాలి. | maaku peLLiki baTTalu kaavaali. |
