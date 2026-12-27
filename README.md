@@ -1,6 +1,6 @@
 # Language lessons
 
-Everyday sentences, conjugated verbs, grammar notes, practice cards, audio and a translator for English speakers learning Hindi, Malayalam, Telugu, Spanish or Brazilian Portuguese.
+Everyday sentences, conjugated verbs, grammar notes, practice cards, audio and a translator for English speakers learning Hindi, Malayalam, Telugu, Spanish, Brazilian Portuguese or Punjabi.
 
 Open the app: https://navinemani.github.io/language-lessons/
 
